@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأيديولوجيات العالمية - موسوعة شاملة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #e74c3c;
+            --accent-color: #3498db;
+            --light-color: #ecf0f1;
+            --dark-color: #2c3e50;
+            --success-color: #27ae60;
+            --warning-color: #f39c12;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--dark-color));
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        nav {
+            background-color: var(--primary-color);
+            display: flex;
+            justify-content: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            max-width: 1200px;
+            width: 100%;
+            justify-content: space-around;
+        }
+        
+        nav li a {
+            color: white;
+            text-decoration: none;
+            padding: 1rem;
+            display: block;
+            transition: background-color 0.3s;
+            position: relative;
+        }
+        
+        nav li a:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        nav li a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 3px;
+            background-color: var(--secondary-color);
+            transition: width 0.3s;
+        }
+        
+        nav li a:hover::after {
+            width: 80%;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill="%232c3e50" opacity="0.1" width="100" height="100"/></svg>');
+            border-radius: 8px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto 1.5rem;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--primary-color);
+            position: relative;
+            padding-bottom: 0.8rem;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 4px;
+            background-color: var(--secondary-color);
+            border-radius: 2px;
+        }
+        
+        .ideologies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .ideology-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .ideology-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+        }
+        
+        .card-header {
+            padding: 1.5rem;
+            background: linear-gradient(135deg, var(--primary-color), #3a506b);
+            color: white;
+            position: relative;
+        }
+        
+        .card-icon {
+            position: absolute;
+            top: 1.5rem;
+            left: 1.5rem;
+            font-size: 1.8rem;
+            opacity: 0.7;
+        }
+        
+        .card-body {
+            padding: 1.8rem;
+            flex-grow: 1;
+        }
+        
+        .card-body h3 {
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 0.5rem;
+        }
+        
+        .card-body p {
+            margin-bottom: 1.2rem;
+            color: #555;
+            line-height: 1.8;
+        }
+        
+        .card-features {
+            margin: 1.2rem 0;
+        }
+        
+        .card-features li {
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .card-features li i {
+            color: var(--accent-color);
+            margin-left: 0.5rem;
+        }
+        
+        .read-more {
+            display: inline-block;
+            padding: 0.7rem 1.5rem;
+            background-color: var(--accent-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s, transform 0.2s;
+            margin-top: 1rem;
+            text-align: center;
+        }
+        
+        .read-more:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+        }
+        
+        /* تفاصيل الأيديولوجيات */
+        .ideology-details {
+            display: none;
+            background: white;
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 3rem;
+        }
+        
+        .ideology-details.active {
+            display: block;
+        }
+        
+        .detail-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--light-color);
+        }
+        
+        .detail-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .detail-section {
+            margin-bottom: 1.5rem;
+        }
+        
+        .detail-section h4 {
+            color: var(--primary-color);
+            margin-bottom: 0.8rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px dashed var(--accent-color);
+        }
+        
+        .personalities {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .personality {
+            background: var(--light-color);
+            padding: 1rem;
+            border-radius: 8px;
+            flex: 1 0 calc(50% - 1rem);
+            text-align: center;
+        }
+        
+        .personality img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 0.5rem;
+            background-color: #ddd;
+        }
+        
+        /* المقارنة */
+        .comparison-controls {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .comparison-select {
+            padding: 0.8rem;
+            border: 2px solid var(--accent-color);
+            border-radius: 5px;
+            font-size: 1rem;
+            min-width: 200px;
+        }
+        
+        .comparison-section {
+            background-color: white;
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 3rem;
+            overflow-x: auto;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1.5rem;
+            min-width: 600px;
+        }
+        
+        .comparison-table th, .comparison-table td {
+            padding: 1.2rem;
+            text-align: right;
+            border: 1px solid #ddd;
+        }
+        
+        .comparison-table th {
+            background: linear-gradient(135deg, var(--primary-color), #3a506b);
+            color: white;
+            font-weight: 600;
+        }
+        
+        .comparison-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .comparison-table tr:hover {
+            background-color: #f1f1f1;
+        }
+        
+        /* الاختبار */
+        .quiz-section {
+            background-color: white;
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        
+        .quiz-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .question {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            border-right: 4px solid var(--accent-color);
+        }
+        
+        .question h3 {
+            margin-bottom: 1.2rem;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+        }
+        
+        .question-number {
+            background-color: var(--accent-color);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: 0.8rem;
+            font-size: 0.9rem;
+        }
+        
+        .options {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.8rem;
+        }
+        
+        .options label {
+            display: flex;
+            padding: 1rem;
+            background-color: #f0f0f0;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s;
+            align-items: center;
+        }
+        
+        .options label:hover {
+            background-color: #e0e0e0;
+            transform: translateX(-5px);
+        }
+        
+        .options input[type="radio"] {
+            margin-left: 0.8rem;
+            transform: scale(1.2);
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 0.9rem 1.8rem;
+            background-color: var(--secondary-color);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            transition: background-color 0.3s, transform 0.2s;
+            margin-top: 1rem;
+        }
+        
+        .btn:hover {
+            background-color: #c0392b;
+            transform: translateY(-2px);
+        }
+        
+        .result {
+            text-align: center;
+            padding: 2.5rem;
+            display: none;
+            background: linear-gradient(135deg, #f9f9f9, white);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-top: 2rem;
+        }
+        
+        .result h3 {
+            margin-bottom: 1.2rem;
+            color: var(--primary-color);
+            font-size: 1.8rem;
+        }
+        
+        .result-score {
+            font-size: 1.2rem;
+            margin: 1.5rem 0;
+            padding: 1rem;
+            background-color: var(--light-color);
+            border-radius: 8px;
+            text-align: right;
+        }
+        
+        .result-detail {
+            text-align: right;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+        
+        footer {
+            background: linear-gradient(135deg, var(--primary-color), var(--dark-color));
+            color: white;
+            text-align: center;
+            padding: 2.5rem;
+            margin-top: 3rem;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-color);
+        }
+        
+        .social-icons {
+            margin-top: 1.5rem;
+            font-size: 1.5rem;
+        }
+        
+        .social-icons a {
+            color: white;
+            margin: 0 0.8rem;
+            transition: color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            color: var(--accent-color);
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .ideologies-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .comparison-controls {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .comparison-table {
+                font-size: 0.9rem;
+            }
+            
+            .detail-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .personality {
+                flex: 1 0 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>موسوعة الأيديولوجيات العالمية</h1>
+            <p>استكشف الأفكار السياسية والاقتصادية التي شكلت عالمنا</p>
+        </div>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#ideologies">الأيديولوجيات</a></li>
+            <li><a href="#comparison">المقارنة</a></li>
+            <li><a href="#quiz">اكتشف أيديولوجيتك</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section id="home" class="hero">
+            <h1>فهم الأيديولوجيات العالمية</h1>
+            <p>الأيديولوجيات هي أنظمة من المعتقدات والأفكار التي توجه الأفراد والمجتمعات في تنظيمهم السياسي والاقتصادي والاجتماعي. يقدم هذا الموقع نظرة شاملة على أهم الأيديولوجيات التي شكلت وتشكل عالمنا المعاصر.</p>
+            <button class="btn" onclick="scrollToSection('ideologies')">اكتشف الأيديولوجيات</button>
+        </section>
+        
+        <section id="ideologies">
+            <h2 class="section-title">الأيديولوجيات الرئيسية</h2>
+            <div class="ideologies-grid">
+                <!-- الليبرالية -->
+                <div class="ideology-card">
+                    <div class="card-header">
+                        <div class="card-icon"><i class="fas fa-balance-scale"></i></div>
+                        <h2>الليبرالية</h2>
+                    </div>
+                    <div class="card-body">
+                        <h3>حرية الفرد كقيمة عليا</h3>
+                        <p>تركز الليبرالية على حرية الفرد، الحقوق المدنية، الديمقراطية التمثيلية، وحرية السوق. تنقسم إلى ليبرالية كلاسيكية (تؤكد على الحرية الاقتصادية) وليبرالية اجتماعية (تؤكد على العدالة الاجتماعية).</p>
+                        
+                        <ul class="card-features">
+                            <li><i class="fas fa-check-circle"></i> الحرية الفردية</li>
+                            <li><i class="fas fa-check-circle"></i> الديمقراطية</li>
+                            <li><i class="fas fa-check-circle"></i> حقوق الإنسان</li>
+                            <li><i class="fas fa-check-circle"></i> اقتصاد السوق</li>
+                        </ul>
+                        
+                        <a href="#" class="read-more" onclick="showDetails('liberalism')">اقرأ المزيد</a>
+                    </div>
+                </div>
+                
+                <!-- الاشتراكية -->
+                <div class="ideology-card">
+                    <div class="card-header">
+                        <div class="card-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                        <h2>الاشتراكية</h2>
+                    </div>
+                    <div class="card-body">
+                        <h3>التملك الاجتماعي لوسائل الإنتاج</h3>
+                        <p>تدعو الاشتراكية إلى الملكية الاجتماعية أو الجماعية لوسائل الإنتاج والتوزيع العادل للثروة. تتراوح بين الاشتراكية الديمقراطية (الإصلاحية) والشيوعية (الثورية).</p>
+                        
+                        <ul class="card-features">
+                            <li><i class="fas fa-check-circle"></i> الملكية الاجتماعية</li>
+                            <li><i class="fas fa-check-circle"></i> العدالة الاقتصادية</li>
+                            <li><i class="fas fa-check-circle"></i> التضامن الاجتماعي</li>
+                            <li><i class="fas fa-check-circle"></i> المساواة</li>
+                        </ul>
+                        
+                        <a href="#" class="read-more" onclick="showDetails('socialism')">اقرأ المزيد</a>
+                    </div>
+                </div>
+                
+                <!-- المحافظة -->
+                <div class="ideology-card">
+                    <div class="card-header">
+                        <div class="card-icon"><i class="fas fa-landmark"></i></div>
+                        <h2>المحافظة</h2>
+                    </div>
+                    <div class="card-body">
+                        <h3>الحفاظ على التقاليد والقيم المستقرة</h3>
+                        <p>تركز المحافظة على الحفاظ على التقاليد والمؤسسات القائمة، والتمسك بالقيم الدينية والأخلاقية التقليدية، والشك في التغيير الجذري.</p>
+                        
+                        <ul class="card-features">
+                            <li><i class="fas fa-check-circle"></i> الحفاظ على التقاليد</li>
+                            <li><i class="fas fa-check-circle"></i> المؤسسات الراسخة</li>
+                            <li><i class="fas fa-check-circle"></i> الاستقرار الاجتماعي</li>
+                            <li><i class="fas fa-check-circle"></i> التغيير التدريجي</li>
+                        </ul>
+                        
+                        <a href="#" class="read-more" onclick="showDetails('conservatism')">اقرأ المزيد</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- تفاصيل الأيديولوجيات -->
+            <div id="liberalism" class="ideology-details">
+                <div class="detail-header">
+                    <h2>الليبرالية</h2>
+                    <p>فلسفة سياسية تؤكد على حرية الفرد والمساواة</p>
+                </div>
+                
+                <div class="detail-content">
+                    <div class="detail-section">
+                        <h4>نظرة عامة</h4>
+                        <p>الليبرالية هي فلسفة سياسية وأخلاقية تقوم على قيم الحرية والمساواة. ظهرت في عصر التنوير كمحاولة لتحرير الأفراد من سيطرة الدولة والمؤسسات الدينية. تؤكد الليبرالية على الحقوق الفردية والمواطنة المتساوية والحكم الديمقراطي.</p>
+                    </div>
+                    
+                    <div class="detail-section">
+                        <h4>آلية العمل</h4>
+                        <p>تعتمد الليبرالية على حكم الأغلبية مع حماية حقوق الأقلية، فصل السلطات، سيادة القانون، واقتصاد السوق. تؤمن بأن الدولة يجب أن تكون محايدة تجاه conceptions of good life وأن تتيح للأفراد حرية اختيار قيمهم وأهدافهم.</p>
+                    </div>
+                    
+                    <div class="detail-section">
+                        <h4>التاريخ</h4>
+                        <p>نشأت في القرن السابع عشر مع مفكرين مثل جون لوك الذي طرح فكرة الحقوق الطبيعية. تطورت خلال الثورات الأمريكية والفرنسية. أصبحت التيار السياسي المهيمن في الغرب خلال القرنين التاسع عشر والعشرين.</p>
+                    </div>
+                    
+                    <div class="detail-section">
+                        <h4>مناطق الانتشار</h4>
+                        <p>أوروبا الغربية، أمريكا الشمالية، أستراليا، وأجزاء من أمريكا اللاتينية وآسيا. تعتبر الليبرالية الأساس الفكري للعديد من الديمقراطيات الغربية.</p>
+                    </div>
+                    
+                    <div class="detail-section">
+                        <h4>شخصيات بارزة</h4>
+                        <div class="personalities">
+                            <div class="personality">
+                                <div class="personality-img">JL</div>
+                                <h5>جون لوك</h5>
+                                <p>فيلسوف إنجليزي</p>
+                            </div>
+                            <div class="personality">
+                                <div class="personality-img">AS</div>
+                                <h5آدم سميث</h5>
+                                <p>اقتصادي اسكتلندي</p>
+                            </div>
+                            <div class="personality">
+                                <div class="personality-img">JS</div>
+                                <h5>جون ستيوارت ميل</h5>
+                                <p>فيلسوف إنجليزي</p>
+                            </div>
+                            <div class="personality">
+                                <div class="personality-img">JR</div>
+                                <h5>جون رولز</h5>
+                                <p>فيلسوف أمريكي</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- يمكن إضافة تفاصيل الأيديولوجيات الأخرى بنفس الطريقة -->
+        </section>
+        
+        <section id="comparison" class="comparison-section">
+            <h2 class="section-title">مقارنة بين الأيديولوجيات</h2>
+            
+            <div class="comparison-controls">
+                <select class="comparison-select" id="ideology1">
+                    <option value="liberalism">الليبرالية</option>
+                    <option value="socialism">الاشتراكية</option>
+                    <option value="conservatism">المحافظة</option>
+                    <option value="nationalism">القومية</option>
+                    <option value="libertarianism">الليبرتارية</option>
+                </select>
+                
+                <span>مقارنة بـ</span>
+                
+                <select class="comparison-select" id="ideology2">
+                    <option value="socialism">الاشتراكية</option>
+                    <option value="liberalism">الليبرالية</option>
+                    <option value="conservatism">المحافظة</option>
+                    <option value="nationalism">القومية</option>
+                    <option value="libertarianism">الليبرتارية</option>
+                </select>
+                
+                <button class="btn" onclick="compareIdeologies()">إجراء المقارنة</button>
+            </div>
+            
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>الجانب</th>
+                        <th id="comp-name1">الليبرالية</th>
+                        <th id="comp-name2">الاشتراكية</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>النظرة للفرد</td>
+                        <td>فرد حر ومستقل</td>
+                        <td>كائن اجتماعي</td>
+                    </tr>
+                    <tr>
+                        <td>النظرة للدولة</td>
+                        <td>دولة محدودة لحماية الحقوق</td>
+                        <td>دولة نشطة لإعادة التوزيع</td>
+                    </tr>
+                    <tr>
+                        <td>النظام الاقتصادي</td>
+                        <td>اقتصاد السوق</td>
+                        <td>اقتصاد مخطط</td>
+                    </tr>
+                    <tr>
+                        <td>نظرية التغيير</td>
+                        <td>الإصلاح التدريجي</td>
+                        <td>التغيير الجذري</td>
+                    </tr>
+                    <tr>
+                        <td>المساواة</td>
+                        <td>مساواة في الفرص</td>
+                        <td>مساواة في النتائج</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <section id="quiz" class="quiz-section">
+            <h2 class="section-title">اكتشف أي الأيديولوجيات تتوافق مع أفكارك</h2>
+            <div class="quiz-container">
+                <div class="question" id="question1">
+                    <h3><span class="question-number">1</span> ما هو موقفك من دور الدولة في الاقتصاد؟</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q1" value="a"> يجب أن تتدخل الدولة بشكل محدود فقط لحماية الحقوق والملكية</label>
+                        <label><input type="radio" name="q1" value="b"> يجب أن تلعب الدولة دوراً نشطاً في توجيه الاقتصاد وإعادة توزيع الثروة</label>
+                        <label><input type="radio" name="q1" value="c"> يجب أن تتدخل الدولة للحفاظ على الاستقرار والتقاليد</label>
+                        <label><input type="radio" name="q1" value="d"> يجب أن تتدخل الدولة لتحقيق مصلحة الأمة فوق المصالح الفردية</label>
+                    </div>
+                </div>
+                
+                <div class="question" id="question2">
+                    <h3><span class="question-number">2</span> ما هي نظرتك للحريات الفردية؟</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q2" value="a"> الحريات الفردية مقدسة ويجب أن تكون مطلقة</label>
+                        <label><input type="radio" name="q2" value="b"> الحريات الفردية مهمة ولكن within إطار المصلحة الجماعية</label>
+                        <label><input type="radio" name="q2" value="c"> الحريات الفردية يجب أن تكون within إطار التقاليد والقيم</label>
+                        <label><input type="radio" name="q2" value="d"> مصلحة الجماعة/الأمة تعلو على الحريات الفردية</label>
+                    </div>
+                </div>
+                
+                <div class="question" id="question3">
+                    <h3><span class="question-number">3</span> كيف تنظر إلى المساواة الاجتماعية؟</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q3" value="a"> المساواة في الفرص أهم من المساواة في النتائج</label>
+                        <label><input type="radio" name="q3" value="b"> المساواة الاقتصادية والاجتماعية ضرورية للعدالة</label>
+                        <label><input type="radio" name="q3" value="c"> التسلسل الهرمي الطبيعي في المجتمع أمر حتمي ومفيد</label>
+                        <label><input type="radio" name="q3" value="d"> الوحدة الوطنية والتماسك الاجتماعي أهم من المساواة</label>
+                    </div>
+                </div>
+                
+                <div class="question" id="question4">
+                    <h3><span class="question-number">4</span> ما هو موقفك من الملكية الخاصة؟</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q4" value="a"> حق مقدس ولا يجوز المساس به</label>
+                        <label><input type="radio" name="q4" value="b"> يجب أن تكون خاضعة للرقابة الاجتماعية والتقييد</label>
+                        <label><input type="radio" name="q4" value="c"> ضرورية ولكن ضمن الأطر التقليدية والمعايير الأخلاقية</label>
+                        <label><input type="radio" name="q4" value="d"> يجب أن تخضع لمصلحة الأمة والجماعة</label>
+                    </div>
+                </div>
+                
+                <div class="question" id="question5">
+                    <h3><span class="question-number">5</span> كيف ترى دور الدين في المجتمع؟</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q5" value="a"> شأن شخصي ولا يجب أن تتدخل فيه الدولة</label>
+                        <label><input type="radio" name="q5" value="b"> يمكن أن يكون أداة للتحرر والعدالة الاجتماعية</label>
+                        <label><input type="radio" name="q5" value="c"> أساس القيم المجتمعية ويجب أن يكون محورياً</label>
+                        <label><input type="radio" name="q5" value="d"> يجب أن يخدم الوحدة الوطنية والهوية الثقافية</label>
+                    </div>
+                </div>
+                
+                <button class="btn" onclick="calculateResult()">اكتشف نتيجتك</button>
+                
+                <div class="result" id="quizResult">
+                    <h3>أيديولوجيتك المتوقعة هي: <span id="ideologyResult">الليبرالية</span></h3>
+                    <div class="result-score">
+                        <p>نتيجة الاختبار: <span id="scoreValue">75%</span> تطابق مع <span id="ideologyName">الليبرالية</span></p>
+                    </div>
+                    <div class="result-detail">
+                        <p>بناءً على إجاباتك، يبدو أنك تفضل الحرية الفردية واقتصاد السوق مع وجود حد أدنى من التدخل الحكومي. قد تتفق مع المبادئ الأساسية للليبرالية الكلاسيكية التي تؤكد على الحقوق الفردية والديمقراطية التمثيلية.</p>
+                        <p>يمكنك الاطلاع على المزيد عن هذه الأيديولوجية في قسم "الأيديولوجيات" أعلاه.</p>
+                    </div>
+                    <button class="btn" onclick="resetQuiz()">إعادة الاختبار</button>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="footer-content">
+            <h3>موسوعة الأيديولوجيات العالمية</h3>
+            <p>مصمم لمساعدة القراء على فهم التيارات الفكرية العالمية بشكل موضوعي</p>
+            
+            <div class="footer-links">
+                <a href="#">عن المشروع</a>
+                <a href="#">المصادر والمراجع</a>
+                <a href="#">اتصل بنا</a>
+                <a href="#">سياسة الخصوصية</a>
+            </div>
+            
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            
+            <p>© 2023 موسوعة الأيديولوجيات العالمية. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script>
+        // دالة للتمرير إلى قسم معين
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        // دالة لعرض تفاصيل الأيديولوجية
+        function showDetails(ideologyId) {
+            // إخفاء جميع التفاصيل أولاً
+            const allDetails = document.querySelectorAll('.ideology-details');
+            allDetails.forEach(detail => {
+                detail.classList.remove('active');
+            });
+            
+            // إظهار التفاصيل المطلوبة
+            const detailToShow = document.getElementById(ideologyId);
+            if (detailToShow) {
+                detailToShow.classList.add('active');
+                detailToShow.scrollIntoView({ behavior: 'smooth' });
+            }
+            
+            // منع السلوك الافتراضي للرابط
+            event.preventDefault();
+        }
+        
+        // دالة لمقارنة الأيديولوجيات
+        function compareIdeologies() {
+            const ideology1 = document.getElementById('ideology1').value;
+            const ideology2 = document.getElementById('ideology2').value;
+            
+            // تحديث أسماء الأيديولوجيات في الجدول
+            document.getElementById('comp-name1').textContent = getArabicName(ideology1);
+            document.getElementById('comp-name2').textContent = getArabicName(ideology2);
+            
+            // هنا يمكن جلب بيانات المقارنة من مصدر بيانات
+            // ولتبسيط الأمور، سنستخدم بيانات ثابتة في هذا المثال
+        }
+        
+        // دالة للحصول على الاسم العربي للأيديولوجية
+        function getArabicName(ideologyId) {
+            const names = {
+                'liberalism': 'الليبرالية',
+                'socialism': 'الاشتراكية',
+                'conservatism': 'المحافظة',
+                'nationalism': 'القومية',
+                'libertarianism': 'الليبرتارية'
+            };
+            
+            return names[ideologyId] || ideologyId;
+        }
+        
+        // دالة لحساب نتيجة الاختبار
+        function calculateResult() {
+            const answers = {
+                q1: document.querySelector('input[name="q1"]:checked')?.value,
+                q2: document.querySelector('input[name="q2"]:checked')?.value,
+                q3: document.querySelector('input[name="q3"]:checked')?.value,
+                q4: document.querySelector('input[name="q4"]:checked')?.value,
+                q5: document.querySelector('input[name="q5"]:checked')?.value
+            };
+            
+            // التأكد من إجابة جميع الأسئلة
+            for (let i = 1; i <= 5; i++) {
+                if (!answers[`q${i}`]) {
+                    alert("يرجى الإجابة على جميع الأسئلة أولاً");
+                    return;
+                }
+            }
+            
+            // حساب النتيجة بناء على الإجابات
+            let score = {
+                liberal: 0,
+                socialist: 0,
+                conservative: 0,
+                nationalist: 0,
+                libertarian: 0
+            };
+            
+            // تحليل الإجابات
+            if (answers.q1 === 'a') { score.liberal += 3; score.libertarian += 4; }
+            if (answers.q1 === 'b') { score.socialist += 4; }
+            if (answers.q1 === 'c') { score.conservative += 3; }
+            if (answers.q1 === 'd') { score.nationalist += 3; }
+            
+            if (answers.q2 === 'a') { score.libertarian += 4; score.liberal += 3; }
+            if (answers.q2 === 'b') { score.socialist += 3; }
+            if (answers.q2 === 'c') { score.conservative += 3; }
+            if (answers.q2 === 'd') { score.nationalist += 4; }
+            
+            if (answers.q3 === 'a') { score.liberal += 3; score.libertarian += 2; }
+            if (answers.q3 === 'b') { score.socialist += 4; }
+            if (answers.q3 === 'c') { score.conservative += 4; }
+            if (answers.q3 === 'd') { score.nationalist += 3; }
+            
+            if (answers.q4 === 'a') { score.libertarian += 4; score.liberal += 3; }
+            if (answers.q4 === 'b') { score.socialist += 4; }
+            if (answers.q4 === 'c') { score.conservative += 3; }
+            if (answers.q4 === 'd') { score.nationalist += 3; }
+            
+            if (answers.q5 === 'a') { score.liberal += 3; score.libertarian += 3; }
+            if (answers.q5 === 'b') { score.socialist += 3; }
+            if (answers.q5 === 'c') { score.conservative += 4; }
+            if (answers.q5 === 'd') { score.nationalist += 4; }
+            
+            // تحديد الأيديولوجية الأقوى
+            let maxScore = 0;
+            let resultIdeology = '';
+            
+            for (const [ideology, points] of Object.entries(score)) {
+                if (points > maxScore) {
+                    maxScore = points;
+                    resultIdeology = ideology;
+                }
+            }
+            
+            // حساب النسبة المئوية (من 20 نقطة كحد أقصى)
+            const percentage = Math.round((maxScore / 20) * 100);
+            
+            // عرض النتيجة
+            const resultElement = document.getElementById('ideologyResult');
+            const ideologyNameElement = document.getElementById('ideologyName');
+            const scoreElement = document.getElementById('scoreValue');
+            const resultContainer = document.getElementById('quizResult');
+            
+            // تحويل الكود إلى اسم الأيديولوجية بالعربية
+            const ideologyNames = {
+                liberal: "الليبرالية",
+                socialist: "الاشتراكية",
+                conservative: "المحافظة",
+                nationalist: "القومية",
+                libertarian: "الليبرتارية"
+            };
+            
+            const ideologyDescriptions = {
+                liberal: "الليبرالية تؤمن بالحرية الفردية، الديمقراطية، حقوق الإنسان، واقتصاد السوق مع وجود ضوابط محدودة. تفضل الحد الأدنى من تدخل الدولة في حياة الأفراد وتؤكد على الحقوق الفردية والحريات المدنية.",
+                socialist: "الاشتراكية تركز على العدالة الاجتماعية، الملكية العامة لوسائل الإنتاج، والتوزيع العادل للثروة ضمن إطار ديمقراطي. تؤمن بدور قوي للدولة في توجيه الاقتصاد وضمان العدالة الاجتماعية.",
+                conservative: "المحافظة تتمسك بالتقاليد والقيم الراسخة، وتفضل التغيير التدريجي والحذر، وتحافظ على المؤسسات القائمة. تؤكد على القيم الدينية والأخلاقية التقليدية ودور الأسرة في المجتمع.",
+                nationalist: "القومية تؤكد على أهمية الهوية الوطنية ومصالح الأمة، وتدعم سيادة الدولة واستقلالها. تعطي أولوية لمصالح الوطن والمواطنين وتؤكد على الوحدة الثقافية واللغوية للشعب.",
+                libertarian: "الليبرتارية تدعو إلى أقصى حد من الحرية الفردية وتقليص دور الدولة إلى أدنى حد possible. ترفض تدخل الدولة في الاقتصاد والحياة الشخصية وتؤمن بسوق حرة بدون قيود تقريباً."
+            };
+            
+            resultElement.textContent = ideologyNames[resultIdeology];
+            ideologyNameElement.textContent = ideologyNames[resultIdeology];
+            scoreElement.textContent = `${percentage}%`;
+            
+            // تحديث الوصف
+            const descriptionElement = document.querySelector('.result-detail p');
+            descriptionElement.textContent = ideologyDescriptions[resultIdeology];
+            
+            resultContainer.style.display = 'block';
+            
+            // التمرير إلى نتيجة الاختبار
+            resultContainer.scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        // دالة إعادة تعيين الاختبار
+        function resetQuiz() {
+            // مسح جميع الإجابات
+            const allInputs = document.querySelectorAll('input[type="radio"]');
+            allInputs.forEach(input => {
+                input.checked = false;
+            });
+            
+            // إخفاء النتيجة
+            document.getElementById('quizResult').style.display = 'none';
+            
+            // التمرير إلى أعلى الاختبار
+            document.getElementById('quiz').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        // إضافة تأثيرات تفاعلية للبطاقات
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.ideology-card');
+            
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-8px)';
+                    this.style.boxShadow = '0 12px 25px rgba(0,0,0,0.15)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                    this.style.boxShadow = '0 4px 15px rgba(0,0,0,0.1)';
+                });
+            });
+            
+            // تهيئة المقارنة
+            compareIdeologies();
+        });
+    </script>
+</body>
+</html>
